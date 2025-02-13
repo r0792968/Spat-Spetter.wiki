@@ -1,3 +1,7 @@
+Spat&Spetter  word een website waar je je gaat kunnen inschrijven voor verf workshops. Voor deze workshops is er geen specifieke doelgroep, alle leeftijden zijn welkom. Je kan filteren op moeilijkheidsgraad, voor nieuwe personen  word het laagste niveau aangeraden. Je kan er al je opgeslagen workshops waar je in geïnteresseerd bent terugvinden.
+
+
+
 Product beschrijving 
 Beschrijving met wat, voor wie en waarom
 User story mapping
